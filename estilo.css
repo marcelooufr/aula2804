@@ -1,0 +1,33 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.conteudo-id{
+    width: 500px;
+    background-color: aqua;
+    color: dodgerblue;
+
+
+
+}
+div{
+    color: blueviolet;
+}
+.importante{
+    font-size: 18px;
+    font-weight: 800;
+    color: crimson;
+}
+.destaque{
+    background-color: coral;
+    font-style: italic;
+}
+#conteudo-principal{
+    border: 1px solid black;
+}
+.produto{
+    border: 1px solid black;
+    width: 300px;
+    display: inline-block;
+    padding: 10px;
+}
